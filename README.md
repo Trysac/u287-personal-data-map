@@ -1,7 +1,6 @@
 # personal-data-map
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-personal-data-map)](https://pypi.org/project/trysac-personal-data-map/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-personal-data-map)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Map personal data in SQL schemas: parse CREATE TABLE statements, classify columns by token-based name rules, flag special categories and trace subject links via foreign keys
 
@@ -11,10 +10,12 @@ Records of processing and privacy reviews need an inventory of which tables hold
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-personal-data-map
+pip install "git+https://github.com/Trysac/u287-personal-data-map"
 # or
-uv add trysac-personal-data-map
+uv add "git+https://github.com/Trysac/u287-personal-data-map"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies. Distribution name: `trysac-personal-data-map`; import name: `personal_data_map`.
