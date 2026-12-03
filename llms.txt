@@ -12,5 +12,6 @@
 
 ## Optional
 
+- [Agent skill](skill/personal-data-map/SKILL.md): SKILL.md with rules and a standalone mapper script
 - [Stack](docs/STACK.md): tools used and discarded
 - [Changelog](CHANGELOG.md): release history

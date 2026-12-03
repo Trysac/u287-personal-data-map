@@ -49,6 +49,10 @@ Errors use `MapError(code, message)` with codes `input_too_large`, `parse_error`
 
 A value scanner needs production data access. `personal_data_map` works from schema text alone and finds tables that are personal data only through a foreign key to a subject table. It cannot infer a personal-data column whose name does not match the configured token rules.
 
+## Agent skill
+
+The folder [`skill/personal-data-map/`](skill/personal-data-map/SKILL.md) packages the mapper as an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy it into your agent's skills directory. It runs on its own: `scripts/personal_data_map.py` is a standalone, standard-library copy of the mapper, so nothing needs to be installed. It reads a schema file only, never connects to a database and makes no network calls. Its output supports a data inventory and is not legal advice.
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md) and [decisions](docs/decisions/)
